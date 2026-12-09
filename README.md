@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Đức Hải
+- Mã học viên: 2A202603943
+- Lớp: K5 · Track 1
+- Sản phẩm AI: Trợ lý AI trả lời câu hỏi về chính sách và quy trình nội bộ (nhân sự, hành chính, CNTT) có trích nguồn tài liệu gốc, cho nhân viên trong công ty tự tra cứu mà không phải chờ phòng HR/hành chính.
 
 | Nhiệm vụ | File |
 |---|---|
